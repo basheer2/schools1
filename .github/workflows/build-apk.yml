@@ -24,15 +24,39 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Install Dependencies & Capacitor
+      - name: Install Capacitor CLI & Android
         run: |
-          npm install --legacy-peer-deps
-          npm install @capacitor/core @capacitor/cli @capacitor/android --legacy-peer-deps
+          npm install @capacitor/core @capacitor/cli @capacitor/android --no-save --legacy-peer-deps
 
-      - name: Build Web Application
-        env:
-          VITE_API_BASE_URL: https://ai.studio
-        run: npm run build
+      - name: Prepare Web Assets & Live Server Config
+        run: |
+          mkdir -p dist
+          cat << 'EOF' > dist/index.html
+          <!DOCTYPE html>
+          <html lang="ar" dir="rtl">
+          <head>
+            <meta charset="UTF-8" />
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>منصة نجاح التعليمية</title>
+            <meta http-equiv="refresh" content="0;url=https://ai.studio" />
+          </head>
+          <body style="font-family:sans-serif;text-align:center;padding-top:40vh;background:#f8fafc;color:#0f766e;">
+            <h2>جاري فتح منصة نجاح التعليمية...</h2>
+          </body>
+          </html>
+          EOF
+          cat << 'EOF' > capacitor.config.json
+          {
+            "appId": "com.najah.school.platform",
+            "appName": "منصة نجاح التعليمية",
+            "webDir": "dist",
+            "server": {
+              "url": "https://ai.studio",
+              "cleartext": true,
+              "androidScheme": "https"
+            }
+          }
+          EOF
 
       - name: Sync Capacitor Android
         run: |
