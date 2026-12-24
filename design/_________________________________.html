@@ -1,0 +1,557 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة الطالب — منصة نجاح التعليمية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea22c467ec6b74ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-brand': '#1E3A8A',
+        'teal-brand': '#0D9488',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#115E59',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#93C5FD',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#5EEAD4',
+        'dark-on-secondary': '#042F2E',
+        'dark-secondary-container': '#115E59',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+
+    <!-- Mobile Top Bar (visible below lg) -->
+    <div class="lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded bg-light-primary flex items-center justify-center text-light-on-primary" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" fill="currentColor"></path>
+            <path d="M5 11.5V16.5C5 18.7 8.13 20.5 12 20.5C15.87 20.5 19 18.7 19 16.5V11.5L12 15.3L5 11.5Z" fill="#5EEAD4"></path>
+          </svg>
+        </div>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">منصة نجاح</span>
+      </div>
+      <button id="mobile-menu-toggle" type="button" aria-label="فتح القائمة الجانبية" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-low text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Right Sidebar Navigation (RTL) -->
+    <aside id="student-sidebar" aria-label="القائمة الرئيسية للطالب" class="hidden lg:flex lg:flex-col lg:w-72 lg:shrink-0 min-h-screen bg-light-surface-container-lowest border-l border-light-outline-variant justify-between">
+      <div class="flex flex-col gap-gutter-lg p-gutter-lg">
+        <!-- Brand Header -->
+        <div class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+          <div class="w-10 h-10 rounded bg-light-primary flex items-center justify-center text-light-on-primary shadow-sm" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" fill="currentColor"></path>
+              <path d="M5 11.5V16.5C5 18.7 8.13 20.5 12 20.5C15.87 20.5 19 18.7 19 16.5V11.5L12 15.3L5 11.5Z" fill="#5EEAD4"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary leading-tight">منصة نجاح</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">بوابة الطالب التعليمية</span>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="flex flex-col gap-gutter-xs">
+          <a href="#dashboard-top" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">الرئيسية</span>
+          </a>
+
+          <a href="#live-classroom-section" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">videocam</span>
+            <span data-design-text-token="label-md">الفصول الافتراضية</span>
+          </a>
+
+          <a href="#recorded-lessons" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_circle</span>
+            <span data-design-text-token="label-md">الدروس المسجلة</span>
+          </a>
+
+          <a href="#assignments-exams" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">assignment</span>
+            <span data-design-text-token="label-md">الواجبات والاختبارات</span>
+          </a>
+
+          <a href="#current-result" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">grading</span>
+            <span data-design-text-token="label-md">نتيجتي الحالية</span>
+          </a>
+
+          <a href="#historical-transcripts-section" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">history_edu</span>
+            <span data-design-text-token="label-md">السجل الأكاديمي للأعوام السابقة</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer: Student Quick Status -->
+      <div class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">العام الدراسي النشط</span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">2025 - 2026</span>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main id="dashboard-top" class="flex-1 min-w-0 p-gutter-md md:p-gutter-xl flex flex-col gap-gutter-xl max-w-6xl mx-auto w-full">
+
+      <!-- 1. Top Welcome Header -->
+      <header class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <div class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center shrink-0 shadow-sm" aria-hidden="true">
+            <span class="material-symbols-outlined text-headline-md">person</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 data-design-text-token="headline-md" class="font-headline text-headline-lg-mobile md:text-headline-md text-light-on-surface">
+              مرحباً، يوسف بن خالد المنصور
+            </h1>
+            <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-xs text-light-on-surface-variant">
+              <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">school</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">مدرسة النور النموذجية الثانوية</span>
+              </span>
+              <span class="text-light-outline-variant" aria-hidden="true">|</span>
+              <span class="inline-flex items-center gap-1.5">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">class</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md">الصف الثالث الثانوي — المسار العلمي</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Permanent Academic ID Badge -->
+        <div class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded-md bg-light-surface-container-low border border-light-outline-variant self-start lg:self-auto">
+          <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">badge</span>
+          <div class="flex flex-col">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">الرقم الأكاديمي الدائم</span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">STU-2024-88412</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 2. Live Virtual Classroom Card (Jitsi Meet Embedded Interface) -->
+      <section id="live-classroom-section" class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">الفصل الافتراضي المباشر</h2>
+          <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-label-md" aria-hidden="true">sensors</span>
+            <span data-design-text-token="label-sm">جاري البث الآن</span>
+          </span>
+        </div>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden shadow-sm flex flex-col">
+          <!-- Jitsi Meet Video Lesson Stage -->
+          <div class="bg-dark-surface text-dark-on-surface p-gutter-md md:p-gutter-lg flex flex-col gap-gutter-md">
+            <!-- Jitsi Top Room Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="px-2.5 py-1 rounded bg-error text-on-error font-label text-label-sm">مباشر</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">الفيزياء — الحث الكهرومغناطيسي وقانون فاراداي</span>
+              </div>
+              <div class="flex items-center gap-gutter-md text-dark-on-surface-variant">
+                <span class="inline-flex items-center gap-1 font-body text-body-sm tabular-nums">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">group</span>
+                  <span data-design-text-token="body-sm">28 طالب متصل</span>
+                </span>
+                <span class="inline-flex items-center gap-1 font-body text-body-sm tabular-nums">
+                  <span class="material-symbols-outlined text-label-lg" aria-hidden="true">schedule</span>
+                  <span data-design-text-token="body-sm">24:15</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Jitsi Main Stage: Lesson Presentation + Teacher Tile -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-stretch">
+              <!-- Active Lesson Board -->
+              <div class="lg:col-span-9 bg-dark-surface-container-low border border-dark-outline-variant rounded-md p-gutter-lg flex flex-col justify-between min-h-64">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-secondary">عرض السبورة التفاعلية — Jitsi Meet</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">الشريحة 4 من 12</span>
+                </div>
+
+                <div class="my-gutter-lg flex flex-col gap-gutter-sm">
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-dark-on-surface">القوة الدافعة الكهربائية الحثية</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant max-w-prose">
+                    تتناسب القوة الدافعة الكهربائية المستحثة في ملف طردياً مع المعدل الزمني لتغير التدفق المغناطيسي الذي يجتازه.
+                  </p>
+                  <div class="mt-gutter-sm inline-flex items-center gap-gutter-sm self-start px-gutter-md py-2 rounded bg-dark-primary-container text-dark-on-primary-container font-label text-label-lg tabular-nums">
+                    <span data-design-text-token="label-lg">ε = -N (ΔΦ / Δt)</span>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-gutter-xs text-dark-on-surface-variant">
+                  <span class="material-symbols-outlined text-label-lg text-dark-secondary" aria-hidden="true">graphic_eq</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm">المعلم يتحدث الآن...</span>
+                </div>
+              </div>
+
+              <!-- Teacher Video Tile & Student Preview -->
+              <div class="lg:col-span-3 flex flex-col gap-gutter-md">
+                <div class="flex-1 bg-dark-surface-container border border-dark-outline-variant rounded-md p-gutter-md flex flex-col items-center justify-center gap-gutter-sm text-center">
+                  <div class="w-16 h-16 rounded-full bg-dark-primary text-dark-on-primary flex items-center justify-center" aria-hidden="true">
+                    <span class="material-symbols-outlined text-headline-lg">cast_for_education</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-dark-on-surface">أ. طارق الحربي</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant">معلم الفيزياء</span>
+                  </div>
+                </div>
+
+                <div class="bg-dark-surface-container-low border border-dark-outline-variant rounded-md px-gutter-md py-3 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface">أنت (يوسف)</span>
+                  <span class="material-symbols-outlined text-title-md text-dark-secondary" aria-hidden="true">mic_off</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Jitsi Arabic Controls Bar -->
+            <div class="flex flex-wrap items-center justify-center gap-gutter-sm pt-gutter-sm">
+              <button type="button" class="jitsi-ctrl-btn inline-flex items-center gap-1.5 px-3 py-2 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">mic_off</span>
+                <span data-design-text-token="label-sm">كتم الصوت</span>
+              </button>
+              <button type="button" class="jitsi-ctrl-btn inline-flex items-center gap-1.5 px-3 py-2 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam_off</span>
+                <span data-design-text-token="label-sm">الكاميرا</span>
+              </button>
+              <button type="button" class="jitsi-ctrl-btn inline-flex items-center gap-1.5 px-3 py-2 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">pan_tool</span>
+                <span data-design-text-token="label-sm">رفع اليد</span>
+              </button>
+              <button type="button" class="jitsi-ctrl-btn inline-flex items-center gap-1.5 px-3 py-2 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-sm">المحادثة</span>
+              </button>
+              <button type="button" class="jitsi-ctrl-btn inline-flex items-center gap-1.5 px-3 py-2 rounded bg-dark-surface-container text-dark-on-surface hover:bg-dark-surface-container-high font-label text-label-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">present_to_all</span>
+                <span data-design-text-token="label-sm">مشاركة الشاشة</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card Footer: Teacher Details + Primary Join Button -->
+          <footer class="p-gutter-lg bg-light-surface-container-lowest border-t border-light-outline-variant flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                أ. طارق بن سليمان الحربي — حصة الفيزياء المباشرة
+              </span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">
+                موعد الحصة: 11:00 صباحاً – 11:45 صباحاً | الغرفة: PHY-302-LIVE
+              </span>
+            </div>
+
+            <button id="join-live-class-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change shrink-0">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">video_call</span>
+              <span id="join-live-label" data-design-text-token="label-lg">دخول الحصة المباشرة</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- 3. Historical Transcripts Table: السجل الأكاديمي للأعوام السابقة -->
+      <section id="historical-transcripts-section" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">السجل الأكاديمي للأعوام السابقة</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+              الشهادات المعتمدة للأعوام الدراسية السابقة مع إمكانية طباعة النسخة الرسمية بصيغة PDF.
+            </p>
+          </div>
+        </div>
+
+        <!-- Inline PDF Ready Notice -->
+        <div id="pdf-notice" role="status" class="hidden items-center justify-between gap-gutter-md px-gutter-md py-3 rounded bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">picture_as_pdf</span>
+            <span id="pdf-notice-text" data-design-text-token="label-md" class="font-label text-label-md">تم تجهيز الشهادة الرسمية بصيغة PDF للطباعة.</span>
+          </div>
+          <button id="close-pdf-notice" type="button" aria-label="إغلاق التنبيه" class="text-light-on-secondary-container hover:opacity-75">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-lg border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+          <table class="w-full text-right border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">العام الدراسي</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">الصف الدراسي</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">المدرسة</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">النسبة المئوية</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">الحالة</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">الشهادة الرسمية</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-light-outline-variant">
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface tabular-nums">
+                  <span data-design-text-token="title-md">2024 - 2025</span>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface">
+                  <span data-design-text-token="body-md">الثاني الثانوي — علمي</span>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant">
+                  <span data-design-text-token="body-md">مدرسة النور النموذجية الثانوية</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-primary tabular-nums">
+                  <span data-design-text-token="label-lg">91.4%</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">ناجح</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <button type="button" data-year="2024 - 2025" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="print-pdf-btn inline-flex items-center justify-center gap-1.5 px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>
+                    <span data-design-text-token="label-md">طباعة الشهادة PDF</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface tabular-nums">
+                  <span data-design-text-token="title-md">2023 - 2024</span>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface">
+                  <span data-design-text-token="body-md">الأول الثانوي</span>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant">
+                  <span data-design-text-token="body-md">مدرسة النور النموذجية الثانوية</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-primary tabular-nums">
+                  <span data-design-text-token="label-lg">89.8%</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">ناجح</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <button type="button" data-year="2023 - 2024" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="print-pdf-btn inline-flex items-center justify-center gap-1.5 px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>
+                    <span data-design-text-token="label-md">طباعة الشهادة PDF</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4 font-title text-title-md text-light-on-surface tabular-nums">
+                  <span data-design-text-token="title-md">2022 - 2023</span>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface">
+                  <span data-design-text-token="body-md">الثالث المتوسط</span>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant">
+                  <span data-design-text-token="body-md">متوسطة الفاروق الأهلية</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-primary tabular-nums">
+                  <span data-design-text-token="label-lg">93.2%</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">ناجح</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <button type="button" data-year="2022 - 2023" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="print-pdf-btn inline-flex items-center justify-center gap-1.5 px-gutter-md py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-md hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">picture_as_pdf</span>
+                    <span data-design-text-token="label-md">طباعة الشهادة PDF</span>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const mobileToggle = document.getElementById('mobile-menu-toggle');
+      const sidebar = document.getElementById('student-sidebar');
+      if (mobileToggle && sidebar) {
+        mobileToggle.addEventListener('click', function () {
+          sidebar.classList.toggle('hidden');
+          sidebar.classList.toggle('flex');
+          sidebar.classList.toggle('flex-col');
+        });
+      }
+
+      const joinBtn = document.getElementById('join-live-class-btn');
+      const joinLabel = document.getElementById('join-live-label');
+      let joined = false;
+      if (joinBtn && joinLabel) {
+        joinBtn.addEventListener('click', function () {
+          joined = !joined;
+          if (joined) {
+            joinLabel.textContent = 'متصل الآن بالحصة المباشرة';
+            joinBtn.classList.remove('bg-light-primary');
+            joinBtn.classList.add('bg-light-secondary');
+          } else {
+            joinLabel.textContent = 'دخول الحصة المباشرة';
+            joinBtn.classList.remove('bg-light-secondary');
+            joinBtn.classList.add('bg-light-primary');
+          }
+        });
+      }
+
+      const pdfNotice = document.getElementById('pdf-notice');
+      const pdfNoticeText = document.getElementById('pdf-notice-text');
+      const closePdfNotice = document.getElementById('close-pdf-notice');
+      document.querySelectorAll('.print-pdf-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const year = btn.getAttribute('data-year');
+          if (pdfNotice && pdfNoticeText) {
+            pdfNoticeText.textContent = 'تم تجهيز شهادة العام الدراسي ' + year + ' بصيغة PDF الرسمية للطباعة.';
+            pdfNotice.classList.remove('hidden');
+            pdfNotice.classList.add('flex');
+          }
+        });
+      });
+
+      if (closePdfNotice && pdfNotice) {
+        closePdfNotice.addEventListener('click', function () {
+          pdfNotice.classList.add('hidden');
+          pdfNotice.classList.remove('flex');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

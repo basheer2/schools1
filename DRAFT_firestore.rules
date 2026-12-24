@@ -1,0 +1,217 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid)) ||
+        request.auth.token.email == 'wwbasheerAlgbry86@gmail.com'
+      );
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidWorkspace(data) {
+      return data.keys().hasAll([
+        'ownerId',
+        'ownerEmail',
+        'workspaceName',
+        'snapshotVersion',
+        'authInitialized',
+        'schoolsCount',
+        'studentsCount',
+        'usersCount',
+        'platformSettings',
+        'schoolSettingsMap',
+        'schoolHomepages',
+        'attendance',
+        'revokedTokenIds',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'ownerId',
+        'ownerEmail',
+        'workspaceName',
+        'snapshotVersion',
+        'authInitialized',
+        'schoolsCount',
+        'studentsCount',
+        'usersCount',
+        'platformSettings',
+        'schoolSettingsMap',
+        'schoolHomepages',
+        'attendance',
+        'revokedTokenIds',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      isValidId(data.ownerId) &&
+      data.ownerEmail is string && data.ownerEmail.size() >= 3 && data.ownerEmail.size() <= 200 &&
+      data.workspaceName is string && data.workspaceName.size() >= 1 && data.workspaceName.size() <= 160 &&
+      data.snapshotVersion is int && data.snapshotVersion >= 0 &&
+      data.authInitialized is bool &&
+      data.schoolsCount is int && data.schoolsCount >= 0 &&
+      data.studentsCount is int && data.studentsCount >= 0 &&
+      data.usersCount is int && data.usersCount >= 0 &&
+      data.platformSettings is map &&
+      data.schoolSettingsMap is map &&
+      data.schoolHomepages is map &&
+      data.attendance is map &&
+      data.revokedTokenIds is list && data.revokedTokenIds.size() <= 500 &&
+      (data.revokedTokenIds.size() == 0 || data.revokedTokenIds[0] is string) &&
+      data.createdAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    function isValidShard(data, workspaceId) {
+      return data.keys().hasAll([
+        'ownerId',
+        'workspaceId',
+        'shardKey',
+        'shardIndex',
+        'items',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      data.keys().hasOnly([
+        'ownerId',
+        'workspaceId',
+        'shardKey',
+        'shardIndex',
+        'items',
+        'createdAt',
+        'updatedAt'
+      ]) &&
+      isValidId(data.ownerId) &&
+      isValidId(data.workspaceId) &&
+      data.workspaceId == workspaceId &&
+      isValidId(data.shardKey) && data.shardKey.size() <= 64 &&
+      data.shardIndex is int && data.shardIndex >= 0 && data.shardIndex <= 500 &&
+      data.items is list && data.items.size() <= 1000 &&
+      (data.items.size() == 0 || data.items[0] is map) &&
+      data.createdAt is timestamp &&
+      data.updatedAt is timestamp;
+    }
+
+    match /admins/{adminId} {
+      allow get: if isVerifiedUser() && isValidId(adminId) && adminId == request.auth.uid;
+      allow list, create, update, delete: if false;
+    }
+
+    match /workspaces/{workspaceId} {
+      allow get: if isVerifiedUser() && isValidId(workspaceId) && (
+        existing().ownerId == request.auth.uid || isAdmin()
+      );
+      allow list: if isVerifiedUser() && (
+        existing().ownerId == request.auth.uid || isAdmin()
+      );
+      allow create: if isVerifiedUser() &&
+        isValidId(workspaceId) &&
+        isValidWorkspace(incoming()) &&
+        incoming().ownerId == request.auth.uid &&
+        incoming().createdAt == request.time &&
+        incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser() &&
+        isValidId(workspaceId) &&
+        isValidWorkspace(incoming()) &&
+        (existing().ownerId == request.auth.uid || isAdmin()) &&
+        incoming().ownerId == existing().ownerId &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().updatedAt == request.time &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'ownerEmail',
+          'workspaceName',
+          'snapshotVersion',
+          'authInitialized',
+          'schoolsCount',
+          'studentsCount',
+          'usersCount',
+          'platformSettings',
+          'schoolSettingsMap',
+          'schoolHomepages',
+          'attendance',
+          'revokedTokenIds',
+          'updatedAt'
+        ]);
+      allow delete: if isVerifiedUser() && isValidId(workspaceId) && (
+        existing().ownerId == request.auth.uid || isAdmin()
+      );
+
+      match /shards/{shardId} {
+        allow get: if isVerifiedUser() &&
+          isValidId(workspaceId) &&
+          isValidId(shardId) && (
+            existing().ownerId == request.auth.uid ||
+            get(/databases/$(database)/documents/workspaces/$(workspaceId)).data.ownerId == request.auth.uid ||
+            isAdmin()
+          );
+        allow list: if isVerifiedUser() &&
+          isValidId(workspaceId) && (
+            existing().ownerId == request.auth.uid ||
+            get(/databases/$(database)/documents/workspaces/$(workspaceId)).data.ownerId == request.auth.uid ||
+            isAdmin()
+          );
+        allow create: if isVerifiedUser() &&
+          isValidId(workspaceId) &&
+          isValidId(shardId) &&
+          isValidShard(incoming(), workspaceId) &&
+          incoming().ownerId == request.auth.uid &&
+          incoming().createdAt == request.time &&
+          incoming().updatedAt == request.time &&
+          exists(/databases/$(database)/documents/workspaces/$(workspaceId)) && (
+            get(/databases/$(database)/documents/workspaces/$(workspaceId)).data.ownerId == request.auth.uid ||
+            isAdmin()
+          );
+        allow update: if isVerifiedUser() &&
+          isValidId(workspaceId) &&
+          isValidId(shardId) &&
+          isValidShard(incoming(), workspaceId) &&
+          incoming().ownerId == existing().ownerId &&
+          incoming().workspaceId == existing().workspaceId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().updatedAt == request.time &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'shardKey',
+            'shardIndex',
+            'items',
+            'updatedAt'
+          ]) && (
+            existing().ownerId == request.auth.uid ||
+            get(/databases/$(database)/documents/workspaces/$(workspaceId)).data.ownerId == request.auth.uid ||
+            isAdmin()
+          );
+        allow delete: if isVerifiedUser() &&
+          isValidId(workspaceId) &&
+          isValidId(shardId) && (
+            existing().ownerId == request.auth.uid ||
+            get(/databases/$(database)/documents/workspaces/$(workspaceId)).data.ownerId == request.auth.uid ||
+            isAdmin()
+          );
+      }
+    }
+  }
+}

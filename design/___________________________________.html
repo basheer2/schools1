@@ -1,0 +1,660 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بوابة النتائج — منصة نجاح التعليمية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea22c467ec6b74ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-brand': '#1E3A8A',
+        'teal-brand': '#0D9488',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#115E59',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#93C5FD',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#5EEAD4',
+        'dark-on-secondary': '#042F2E',
+        'dark-secondary-container': '#115E59',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <!-- Platform Logo -->
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded">
+          <div class="w-10 h-10 rounded bg-light-primary flex items-center justify-center text-light-on-primary shadow-sm" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" fill="currentColor"></path>
+              <path d="M5 11.5V16.5C5 18.7 8.13 20.5 12 20.5C15.87 20.5 19 18.7 19 16.5V11.5L12 15.3L5 11.5Z" fill="#5EEAD4"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary leading-tight">منصة نجاح</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">بوابة التعليم والنتائج</span>
+          </div>
+        </a>
+
+        <!-- Navigation Links -->
+        <nav aria-label="التنقل الرئيسي" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#top" class="font-label text-label-lg text-light-primary hover:text-light-secondary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">الرئيسية</span>
+          </a>
+          <a href="#about-platform" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-md">عن المنصة</span>
+          </a>
+          <a href="#partner-schools" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-md">المدارس المشتركة</span>
+          </a>
+          <a href="#login" class="font-label text-label-md text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-md">تسجيل الدخول</span>
+          </a>
+        </nav>
+
+        <!-- Primary CTA Button -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#lookup-section" data-component-id="button-primary-nav" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+            <span data-design-text-token="label-lg">استعلام عن النتيجة</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+      <!-- Hero Section -->
+      <section id="lookup-section" class="bg-light-surface-container-lowest border-b border-light-outline-variant py-12 lg:py-16">
+        <div class="max-w-7xl mx-auto px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Hero Copy & Trust Metrics -->
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-label-lg" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">منصة تعليمية معتمدة لعدة مدارس</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+                البوابة الموحدة للاستعلام عن نتائج الطلاب
+              </h1>
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+                منصة سحابية متكاملة تربط المدارس والطلاب وأولياء الأمور في مكان واحد. استعلم عن كشف الدرجات الفصلي والنهائي فور اعتماده برقم الجلوس وبخطوات بسيطة.
+              </p>
+            </div>
+
+            <!-- Trust Stats Row -->
+            <div id="partner-schools" class="grid grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">+120</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">مدرسة مشتركة</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-secondary tabular-nums">99.9%</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">دقة وموثوقية الرصد</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary tabular-nums">24/7</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">إتاحة فورية للشهادات</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Exam Result Lookup Card -->
+          <div class="lg:col-span-6">
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg md:p-gutter-xl shadow-md flex flex-col gap-gutter-lg">
+              <header class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">بطاقة الاستعلام عن النتيجة</h2>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">أدخل بيانات الطالب لعرض بطاقة الدرجات المعتمدة</p>
+                </div>
+                <div class="w-11 h-11 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0" aria-hidden="true">
+                  <span class="material-symbols-outlined text-headline-sm">school</span>
+                </div>
+              </header>
+
+              <form id="result-lookup-form" class="flex flex-col gap-gutter-md" novalidate>
+                <!-- Dropdown: School -->
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">اختر المدرسة</span>
+                  <div class="relative flex items-center">
+                    <span class="material-symbols-outlined absolute right-3 text-light-outline text-title-lg pointer-events-none" aria-hidden="true">domain</span>
+                    <select id="school-select" name="school" class="w-full pr-10 pl-8 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none transition-colors duration-state-change">
+                      <option value="مدرسة النور النموذجية الثانوية">مدرسة النور النموذجية الثانوية</option>
+                      <option value="مدارس الرواد الأهلية">مدارس الرواد الأهلية</option>
+                      <option value="ثانوية المستقبل الدولية">ثانوية المستقبل الدولية</option>
+                      <option value="أكاديمية البيان للبنات">أكاديمية البيان للبنات</option>
+                    </select>
+                  </div>
+                </label>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <!-- Dropdown: Academic Year -->
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">العام الدراسي</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined absolute right-3 text-light-outline text-title-lg pointer-events-none" aria-hidden="true">calendar_today</span>
+                      <select id="year-select" name="year" class="w-full pr-10 pl-8 py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md tabular-nums focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none transition-colors duration-state-change">
+                        <option value="2025 - 2026">2025 - 2026</option>
+                        <option value="2024 - 2025">2024 - 2025</option>
+                        <option value="2023 - 2024">2023 - 2024</option>
+                      </select>
+                    </div>
+                  </label>
+
+                  <!-- Input: Seat Number -->
+                  <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                    <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">رقم الجلوس</span>
+                    <div class="relative flex items-center">
+                      <span class="material-symbols-outlined absolute right-3 text-light-outline text-title-lg pointer-events-none" aria-hidden="true">badge</span>
+                      <input id="seat-input" type="text" inputmode="numeric" value="204815" placeholder="مثال: 204815" class="w-full pr-10 pl-gutter-md py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md tabular-nums placeholder:text-light-outline focus:border-light-primary focus:ring-2 focus:ring-light-primary-container focus:outline-none transition-colors duration-state-change">
+                    </div>
+                  </label>
+                </div>
+
+                <!-- Error / Hint Row -->
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+                  <span id="lookup-feedback" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    أرقام جلوس تجريبية:
+                    <button type="button" data-seat="204815" class="sample-seat-btn font-label text-label-sm text-light-primary hover:underline mx-1 tabular-nums">204815</button>
+                    أو
+                    <button type="button" data-seat="204902" class="sample-seat-btn font-label text-label-sm text-light-primary hover:underline mx-1 tabular-nums">204902</button>
+                  </span>
+                  <span id="lookup-error" role="alert" data-design-text-token="body-sm" class="hidden font-label text-label-sm text-error">يرجى إدخال رقم الجلوس بشكل صحيح</span>
+                </div>
+
+                <!-- Bold Submit Button -->
+                <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-title-lg" aria-hidden="true">fact_check</span>
+                  <span data-design-text-token="label-lg">عرض النتيجة</span>
+                </button>
+              </form>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preview Section: Printable Arabic Student Result Card -->
+      <section id="result-preview-section" class="py-12 lg:py-16 bg-light-surface">
+        <div class="max-w-5xl mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+
+          <!-- Section Heading -->
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                معاينة بطاقة درجات الطالب
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                نموذج رسمي قابل للطباعة يعرض درجات الفصلين الدراسيين والمجموع وحالة النجاح لكل مادة.
+              </p>
+            </div>
+
+            <button id="print-preview-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg shadow-sm hover:bg-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary transition-colors duration-state-change ease-state-change self-start sm:self-auto">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">print</span>
+              <span data-design-text-token="label-lg">طباعة بطاقة الدرجات</span>
+            </button>
+          </div>
+
+          <!-- Inline Print Ready Notice (hidden by default) -->
+          <div id="print-notice" role="status" class="hidden items-center justify-between gap-gutter-md px-gutter-md py-3 rounded bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">تم تجهيز بطاقة الدرجات بصيغة الطباعة الرسمية.</span>
+            </div>
+            <button id="close-print-notice" type="button" aria-label="إغلاق التنبيه" class="text-light-on-secondary-container hover:opacity-75">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+            </button>
+          </div>
+
+          <!-- Printable Student Result Card -->
+          <article id="student-result-card" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-sm overflow-hidden">
+            <!-- Official Card Top Bar -->
+            <div class="bg-light-primary text-light-on-primary px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-md">
+                <div class="w-11 h-11 rounded bg-light-surface-container-lowest text-light-primary flex items-center justify-center shrink-0" aria-hidden="true">
+                  <span class="material-symbols-outlined text-headline-sm">workspace_premium</span>
+                </div>
+                <div class="flex flex-col">
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">بطاقة درجات الطالب الرسمية</h3>
+                  <span id="card-school-name" data-design-text-token="body-sm" class="font-body text-body-sm text-light-primary-container">مدرسة النور النموذجية الثانوية</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-sm bg-light-surface-container-lowest text-light-primary px-3 py-1.5 rounded">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">العام الدراسي:</span>
+                <span id="card-academic-year" data-design-text-token="label-md" class="font-label text-label-md tabular-nums">2025 - 2026</span>
+              </div>
+            </div>
+
+            <!-- Student Info & Summary Strip -->
+            <div class="p-gutter-lg bg-light-surface-container-low border-b border-light-outline-variant grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">اسم الطالب</span>
+                <span id="card-student-name" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">يوسف بن خالد المنصور</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">رقم الجلوس</span>
+                <span id="card-seat-number" data-design-text-token="title-md" class="font-title text-title-md text-light-primary tabular-nums">204815</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">الصف الدراسي</span>
+                <span id="card-grade-level" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">الثالث الثانوي — علمي</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">المجموع الكلي والنسبة</span>
+                <span id="card-total-summary" data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">488 / 600 (81.3%)</span>
+              </div>
+            </div>
+
+            <!-- Subjects Grades Table -->
+            <div class="p-gutter-lg">
+              <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-md border border-light-outline-variant bg-light-surface-container-lowest">
+                <table class="w-full text-right border-collapse">
+                  <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+                    <tr>
+                      <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                        <span data-design-text-token="label-md">المادة</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                        <span data-design-text-token="label-md">الفصل الأول</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                        <span data-design-text-token="label-md">الفصل الثاني</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                        <span data-design-text-token="label-md">المجموع من 100</span>
+                      </th>
+                      <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                        <span data-design-text-token="label-md">الحالة</span>
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody id="grades-table-body" class="divide-y divide-light-outline-variant">
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">اللغة العربية</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">46</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">48</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">
+                        <span data-design-text-token="label-lg">94</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-sm">ناجح</span>
+                        </span>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">الرياضيات</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">45</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">47</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">
+                        <span data-design-text-token="label-lg">92</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-sm">ناجح</span>
+                        </span>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">الفيزياء</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">41</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">44</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">
+                        <span data-design-text-token="label-lg">85</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-sm">ناجح</span>
+                        </span>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">الكيمياء</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">44</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">46</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">
+                        <span data-design-text-token="label-lg">90</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-sm">ناجح</span>
+                        </span>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">اللغة الإنجليزية</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">40</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">42</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">
+                        <span data-design-text-token="label-lg">82</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5">
+                        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                          <span data-design-text-token="label-sm">ناجح</span>
+                        </span>
+                      </td>
+                    </tr>
+                    <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                      <td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface">
+                        <span data-design-text-token="title-md">الأحياء</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">21</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                        <span data-design-text-token="body-md">24</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5 font-label text-label-lg text-light-on-surface tabular-nums">
+                        <span data-design-text-token="label-lg">45</span>
+                      </td>
+                      <td class="px-gutter-md py-3.5">
+                        <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                          <span class="material-symbols-outlined text-label-md" aria-hidden="true">cancel</span>
+                          <span data-design-text-token="label-sm">راسب</span>
+                        </span>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Official Card Footer -->
+            <footer class="px-gutter-lg py-gutter-md bg-light-surface-container-low border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm text-light-on-surface-variant">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">verified</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm">وثيقة إلكترونية معتمدة من منصة نجاح التعليمية — صالحة للطباعة والمراجعة الرسمية.</span>
+              </div>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">رمز التحقق: VER-2026-88412</span>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="about-platform" class="bg-light-surface-container-lowest border-t border-light-outline-variant py-gutter-lg">
+      <div class="max-w-7xl mx-auto px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">منصة نجاح التعليمية</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">— نظام إدارة المدارس وبوابة النتائج العامة</span>
+        </div>
+        <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+          © 2026 منصة نجاح التعليمية. جميع الحقوق محفوظة.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const students = {
+        '204815': {
+          name: 'يوسف بن خالد المنصور',
+          grade: 'الثالث الثانوي — علمي',
+          subjects: [
+            { name: 'اللغة العربية', term1: 46, term2: 48 },
+            { name: 'الرياضيات', term1: 45, term2: 47 },
+            { name: 'الفيزياء', term1: 41, term2: 44 },
+            { name: 'الكيمياء', term1: 44, term2: 46 },
+            { name: 'اللغة الإنجليزية', term1: 40, term2: 42 },
+            { name: 'الأحياء', term1: 21, term2: 24 }
+          ]
+        },
+        '204902': {
+          name: 'سارة بنت عبدالله العتيبي',
+          grade: 'الثالث الثانوي — علمي',
+          subjects: [
+            { name: 'اللغة العربية', term1: 49, term2: 49 },
+            { name: 'الرياضيات', term1: 48, term2: 50 },
+            { name: 'الفيزياء', term1: 46, term2: 48 },
+            { name: 'الكيمياء', term1: 47, term2: 49 },
+            { name: 'اللغة الإنجليزية', term1: 45, term2: 47 },
+            { name: 'الأحياء', term1: 48, term2: 49 }
+          ]
+        }
+      };
+
+      const form = document.getElementById('result-lookup-form');
+      const schoolSelect = document.getElementById('school-select');
+      const yearSelect = document.getElementById('year-select');
+      const seatInput = document.getElementById('seat-input');
+      const errorEl = document.getElementById('lookup-error');
+      const tableBody = document.getElementById('grades-table-body');
+      const cardSchool = document.getElementById('card-school-name');
+      const cardYear = document.getElementById('card-academic-year');
+      const cardStudent = document.getElementById('card-student-name');
+      const cardSeat = document.getElementById('card-seat-number');
+      const cardGrade = document.getElementById('card-grade-level');
+      const cardSummary = document.getElementById('card-total-summary');
+      const previewSection = document.getElementById('result-preview-section');
+      const printBtn = document.getElementById('print-preview-btn');
+      const printNotice = document.getElementById('print-notice');
+      const closeNoticeBtn = document.getElementById('close-print-notice');
+
+      function renderStudent(seat, school, year) {
+        const record = students[seat] || students['204815'];
+        cardSchool.textContent = school;
+        cardYear.textContent = year;
+        cardStudent.textContent = students[seat] ? record.name : 'طالب مسجل (' + seat + ')';
+        cardSeat.textContent = seat;
+        cardGrade.textContent = record.grade;
+
+        let totalScore = 0;
+        const maxTotal = record.subjects.length * 100;
+        tableBody.innerHTML = '';
+
+        record.subjects.forEach(function (subj) {
+          const sum = subj.term1 + subj.term2;
+          totalScore += sum;
+          const passed = sum >= 50;
+
+          const tr = document.createElement('tr');
+          tr.className = 'hover:bg-light-surface-container-low transition-colors duration-state-change';
+
+          const badgeHtml = passed
+            ? '<span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm"><span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span><span data-design-text-token="label-sm">ناجح</span></span>'
+            : '<span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm"><span class="material-symbols-outlined text-label-md" aria-hidden="true">cancel</span><span data-design-text-token="label-sm">راسب</span></span>';
+
+          tr.innerHTML =
+            '<td class="px-gutter-md py-3.5 font-title text-title-md text-light-on-surface"><span data-design-text-token="title-md">' + subj.name + '</span></td>' +
+            '<td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-md">' + subj.term1 + '</span></td>' +
+            '<td class="px-gutter-md py-3.5 font-body text-body-md text-light-on-surface-variant tabular-nums"><span data-design-text-token="body-md">' + subj.term2 + '</span></td>' +
+            '<td class="px-gutter-md py-3.5 font-label text-label-lg text-light-on-surface tabular-nums"><span data-design-text-token="label-lg">' + sum + '</span></td>' +
+            '<td class="px-gutter-md py-3.5">' + badgeHtml + '</td>';
+
+          tableBody.appendChild(tr);
+        });
+
+        const pct = ((totalScore / maxTotal) * 100).toFixed(1);
+        cardSummary.textContent = totalScore + ' / ' + maxTotal + ' (' + pct + '%)';
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        const seat = seatInput.value.trim();
+        if (!seat) {
+          errorEl.classList.remove('hidden');
+          seatInput.focus();
+          return;
+        }
+        errorEl.classList.add('hidden');
+        renderStudent(seat, schoolSelect.value, yearSelect.value);
+        previewSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+
+      document.querySelectorAll('.sample-seat-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const seat = btn.getAttribute('data-seat');
+          seatInput.value = seat;
+          errorEl.classList.add('hidden');
+          renderStudent(seat, schoolSelect.value, yearSelect.value);
+        });
+      });
+
+      printBtn.addEventListener('click', function () {
+        printNotice.classList.remove('hidden');
+        printNotice.classList.add('flex');
+      });
+
+      closeNoticeBtn.addEventListener('click', function () {
+        printNotice.classList.add('hidden');
+        printNotice.classList.remove('flex');
+      });
+    })();
+  </script>
+
+
+</body></html>

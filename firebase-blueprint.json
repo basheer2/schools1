@@ -1,0 +1,161 @@
+{
+  "entities": {
+    "Workspace": {
+      "title": "Workspace",
+      "description": "Root cloud persistence workspace metadata and global settings maps for the school platform.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID of the workspace owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerEmail": {
+          "type": "string",
+          "description": "Verified email address of the workspace owner.",
+          "maxLength": 200
+        },
+        "workspaceName": {
+          "type": "string",
+          "description": "Display name of the synced cloud workspace.",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "snapshotVersion": {
+          "type": "integer",
+          "description": "Monotonic server snapshot counter for conflict-safe cloud sync."
+        },
+        "authInitialized": {
+          "type": "boolean",
+          "description": "Whether initial platform credentials have been claimed."
+        },
+        "schoolsCount": {
+          "type": "integer",
+          "description": "Total persisted schools count."
+        },
+        "studentsCount": {
+          "type": "integer",
+          "description": "Total persisted students count."
+        },
+        "usersCount": {
+          "type": "integer",
+          "description": "Total persisted user accounts count."
+        },
+        "platformSettings": {
+          "type": "object",
+          "description": "Platform-wide configuration map."
+        },
+        "schoolSettingsMap": {
+          "type": "object",
+          "description": "Per-school configuration maps keyed by school name."
+        },
+        "schoolHomepages": {
+          "type": "object",
+          "description": "Per-school public portal homepage settings keyed by school name."
+        },
+        "attendance": {
+          "type": "object",
+          "description": "Attendance map keyed by student seat number."
+        },
+        "revokedTokenIds": {
+          "type": "array",
+          "description": "Bounded list of recently revoked token IDs."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the cloud workspace was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the cloud workspace was last synced."
+        }
+      },
+      "required": [
+        "ownerId",
+        "ownerEmail",
+        "workspaceName",
+        "snapshotVersion",
+        "authInitialized",
+        "schoolsCount",
+        "studentsCount",
+        "usersCount",
+        "platformSettings",
+        "schoolSettingsMap",
+        "schoolHomepages",
+        "attendance",
+        "revokedTokenIds",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WorkspaceShard": {
+      "title": "WorkspaceShard",
+      "description": "Typed domain collection shard stored under a cloud workspace using native Firestore lists and maps.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "description": "Firebase Auth UID matching the parent workspace owner.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "workspaceId": {
+          "type": "string",
+          "description": "Parent workspace document identifier.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "shardKey": {
+          "type": "string",
+          "description": "Domain collection name for this shard.",
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "shardIndex": {
+          "type": "integer",
+          "description": "Zero-based shard sequence index."
+        },
+        "items": {
+          "type": "array",
+          "description": "Bounded list of native record objects for this collection shard."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp."
+        }
+      },
+      "required": [
+        "ownerId",
+        "workspaceId",
+        "shardKey",
+        "shardIndex",
+        "items",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/workspaces/{workspaceId}": {
+      "schema": {
+        "$ref": "#/entities/Workspace"
+      },
+      "description": "Root cloud persistence workspace owned by the verified platform administrator."
+    },
+    "/workspaces/{workspaceId}/shards/{shardId}": {
+      "schema": {
+        "$ref": "#/entities/WorkspaceShard"
+      },
+      "description": "Subcollection storing domain record lists (schools, users, students, grades, classes, virtualClasses, news, logs) as native Firestore arrays."
+    }
+  }
+}

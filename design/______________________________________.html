@@ -1,0 +1,575 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لوحة مالك المنصة — منصة نجاح التعليمية</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ea22c467ec6b74ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy-brand': '#1E3A8A',
+        'teal-brand': '#0D9488',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FEE2E2',
+        'on-error-container': '#7F1D1D',
+        'light-primary': '#1E3A8A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#DBEAFE',
+        'light-on-primary-container': '#1E3A8A',
+        'light-secondary': '#006A61',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CCFBF1',
+        'light-on-secondary-container': '#115E59',
+        'light-background': '#F8FAFC',
+        'light-on-background': '#0F172A',
+        'light-surface': '#F8FAFC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F5F9',
+        'light-surface-container': '#E2E8F0',
+        'light-surface-container-high': '#CBD5E1',
+        'light-on-surface': '#0F172A',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#64748B',
+        'light-outline-variant': '#CBD5E1',
+        'dark-primary': '#93C5FD',
+        'dark-on-primary': '#0F172A',
+        'dark-primary-container': '#1E3A8A',
+        'dark-on-primary-container': '#DBEAFE',
+        'dark-secondary': '#5EEAD4',
+        'dark-on-secondary': '#042F2E',
+        'dark-secondary-container': '#115E59',
+        'dark-on-secondary-container': '#CCFBF1',
+        'dark-background': '#0F172A',
+        'dark-on-background': '#F8FAFC',
+        'dark-surface': '#0F172A',
+        'dark-surface-container-lowest': '#020617',
+        'dark-surface-container-low': '#1E293B',
+        'dark-surface-container': '#334155',
+        'dark-surface-container-high': '#475569',
+        'dark-on-surface': '#F8FAFC',
+        'dark-on-surface-variant': '#CBD5E1',
+        'dark-outline': '#94A3B8',
+        'dark-outline-variant': '#334155',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cairo"', 'sans-serif'],
+        'headline': ['"Cairo"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Cairo"', 'sans-serif'],
+        'label': ['"Cairo"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '56px', letterSpacing: '0px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '0px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '42px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row bg-light-surface">
+
+    <!-- Mobile Top Bar -->
+    <div class="lg:hidden bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-md py-3 flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-9 h-9 rounded bg-light-primary flex items-center justify-center text-light-on-primary" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" fill="currentColor"></path>
+            <path d="M5 11.5V16.5C5 18.7 8.13 20.5 12 20.5C15.87 20.5 19 18.7 19 16.5V11.5L12 15.3L5 11.5Z" fill="#5EEAD4"></path>
+          </svg>
+        </div>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-primary">منصة نجاح — المالك</span>
+      </div>
+      <button id="saas-mobile-toggle" type="button" aria-label="فتح القائمة الجانبية" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-low text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+
+    <!-- Right Sidebar Navigation (RTL) -->
+    <aside id="saas-sidebar" aria-label="القائمة الجانبية لمالك المنصة" class="hidden lg:flex lg:flex-col lg:w-72 lg:shrink-0 min-h-screen bg-light-surface-container-lowest border-l border-light-outline-variant justify-between">
+      <div class="flex flex-col gap-gutter-lg p-gutter-lg">
+        <!-- Brand Header -->
+        <div class="flex items-center gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+          <div class="w-10 h-10 rounded bg-light-primary flex items-center justify-center text-light-on-primary shadow-sm" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 3L2 8.5L12 14L22 8.5L12 3Z" fill="currentColor"></path>
+              <path d="M5 11.5V16.5C5 18.7 8.13 20.5 12 20.5C15.87 20.5 19 18.7 19 16.5V11.5L12 15.3L5 11.5Z" fill="#5EEAD4"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary leading-tight">منصة نجاح</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">إدارة المنصة السحابية</span>
+          </div>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="flex flex-col gap-gutter-xs">
+          <a href="#saas-metrics" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">analytics</span>
+            <span data-design-text-token="label-md">نظرة عامة</span>
+          </a>
+
+          <a href="#schools-table-section" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded bg-light-primary-container text-light-on-primary-container font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">domain</span>
+            <span data-design-text-token="label-lg">المدارس المشتركة</span>
+          </a>
+
+          <a href="#billing" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">payments</span>
+            <span data-design-text-token="label-md">الاشتراكات والفوترة</span>
+          </a>
+
+          <a href="#domains" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dns</span>
+            <span data-design-text-token="label-md">النطاقات الفرعية</span>
+          </a>
+
+          <a href="#settings" class="flex items-center gap-gutter-sm px-gutter-md py-3 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-md">إعدادات المنصة</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar Footer -->
+      <div class="p-gutter-lg border-t border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-xs">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">حالة الخادم السحابي</span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary">متصل — 99.98% تشغيل</span>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 min-w-0 p-gutter-md md:p-gutter-xl flex flex-col gap-gutter-xl max-w-6xl mx-auto w-full">
+
+      <!-- Page Header -->
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+            لوحة مالك المنصة
+          </h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+            إدارة المدارس المشتركة، الباقات السحابية، والنطاقات الفرعية عبر البنية متعددة المستأجرين.
+          </p>
+        </div>
+
+        <button id="add-school-btn" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-secondary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary self-start sm:self-auto">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add_business</span>
+          <span data-design-text-token="label-lg">إضافة مدرسة جديدة</span>
+        </button>
+      </header>
+
+      <!-- 1. Top SaaS Metrics Cards -->
+      <section id="saas-metrics" aria-label="مؤشرات المنصة السحابية" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">عدد المدارس المشتركة</span>
+            <span id="saas-schools-count" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">124</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">+6 مدارس هذا الشهر</span>
+          </div>
+          <div class="w-12 h-12 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0" aria-hidden="true">
+            <span class="material-symbols-outlined text-headline-md">apartment</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">إجمالي الطلاب النشطين</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-secondary tabular-nums">48,920</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">عبر جميع النطاقات النشطة</span>
+          </div>
+          <div class="w-12 h-12 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0" aria-hidden="true">
+            <span class="material-symbols-outlined text-headline-md">groups</span>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">الإيرادات الشهرية</span>
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-primary tabular-nums">186,400 ر.س</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-secondary">نمو 14.2% عن الشهر الماضي</span>
+          </div>
+          <div class="w-12 h-12 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0" aria-hidden="true">
+            <span class="material-symbols-outlined text-headline-md">account_balance_wallet</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Inline Action Notice -->
+      <div id="saas-notice" role="status" class="hidden items-center justify-between gap-gutter-md px-gutter-md py-3 rounded bg-light-secondary-container text-light-on-secondary-container border border-light-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">check_circle</span>
+          <span id="saas-notice-text" data-design-text-token="label-md" class="font-label text-label-md">تم تحديث بيانات المدرسة بنجاح.</span>
+        </div>
+        <button id="close-saas-notice" type="button" aria-label="إغلاق التنبيه" class="text-light-on-secondary-container hover:opacity-75">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <!-- 2. Registered Schools Management Table -->
+      <section id="schools-table-section" aria-label="جدول إدارة المدارس المسجلة" class="flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+          <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface">المدارس المسجلة في المنصة</h2>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">إدارة الاشتراكات، النطاقات الفرعية، وحالة التفعيل</span>
+        </div>
+
+        <div data-component-id="table-standard" data-component-type="table" data-component-variant="standard" class="w-full overflow-x-auto rounded-lg border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+          <table class="w-full text-right border-collapse">
+            <thead class="bg-light-surface-container-low border-b border-light-outline-variant">
+              <tr>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">المدرسة</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">النطاق الفرعي</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">الباقة النشطة</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">عدد الطلاب</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">الحالة</span>
+                </th>
+                <th scope="col" class="px-gutter-md py-3.5 font-label text-label-md text-light-on-surface">
+                  <span data-design-text-token="label-md">إجراءات الإدارة</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody id="schools-tbody" class="divide-y divide-light-outline-variant">
+              <!-- School 1 -->
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-10 rounded-md bg-light-primary text-light-on-primary flex items-center justify-center shrink-0" aria-hidden="true">
+                      <span class="material-symbols-outlined text-title-lg">school</span>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">مدرسة النور النموذجية الثانوية</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant" dir="ltr">
+                  <span data-design-text-token="body-md">alnoor.najah-edu.sa</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-md text-light-primary">
+                  <span data-design-text-token="label-md">المؤسسية</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-on-surface tabular-nums">
+                  <span data-design-text-token="label-lg">1,248</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="status-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">نشط</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" data-school="مدرسة النور النموذجية الثانوية" class="manage-school-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">tune</span>
+                      <span data-design-text-token="label-sm">إدارة</span>
+                    </button>
+                    <button type="button" data-school="مدرسة النور النموذجية الثانوية" class="toggle-status-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+                      <span data-design-text-token="label-sm">تعليق</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- School 2 -->
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-10 rounded-md bg-light-secondary text-light-on-secondary flex items-center justify-center shrink-0" aria-hidden="true">
+                      <span class="material-symbols-outlined text-title-lg">auto_stories</span>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">مدارس الرواد الأهلية</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant" dir="ltr">
+                  <span data-design-text-token="body-md">alrowad.najah-edu.sa</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-md text-light-primary">
+                  <span data-design-text-token="label-md">المؤسسية</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-on-surface tabular-nums">
+                  <span data-design-text-token="label-lg">2,140</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="status-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">نشط</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" data-school="مدارس الرواد الأهلية" class="manage-school-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">tune</span>
+                      <span data-design-text-token="label-sm">إدارة</span>
+                    </button>
+                    <button type="button" data-school="مدارس الرواد الأهلية" class="toggle-status-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+                      <span data-design-text-token="label-sm">تعليق</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- School 3 -->
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-10 rounded-md bg-light-primary-container text-light-on-primary-container flex items-center justify-center shrink-0" aria-hidden="true">
+                      <span class="material-symbols-outlined text-title-lg">public</span>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">ثانوية المستقبل الدولية</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant" dir="ltr">
+                  <span data-design-text-token="body-md">future.najah-edu.sa</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-md text-light-secondary">
+                  <span data-design-text-token="label-md">المتقدمة</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-on-surface tabular-nums">
+                  <span data-design-text-token="label-lg">890</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="status-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">نشط</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" data-school="ثانوية المستقبل الدولية" class="manage-school-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">tune</span>
+                      <span data-design-text-token="label-sm">إدارة</span>
+                    </button>
+                    <button type="button" data-school="ثانوية المستقبل الدولية" class="toggle-status-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+                      <span data-design-text-token="label-sm">تعليق</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- School 4 (Suspended) -->
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-10 rounded-md bg-light-surface-container text-light-on-surface-variant flex items-center justify-center shrink-0" aria-hidden="true">
+                      <span class="material-symbols-outlined text-title-lg">account_balance</span>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">مدارس الأفق العالمية</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant" dir="ltr">
+                  <span data-design-text-token="body-md">alofoq.najah-edu.sa</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-md text-light-on-surface-variant">
+                  <span data-design-text-token="label-md">الأساسية</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-on-surface tabular-nums">
+                  <span data-design-text-token="label-lg">415</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="status-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">pause_circle</span>
+                    <span data-design-text-token="label-sm">معلق</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" data-school="مدارس الأفق العالمية" class="manage-school-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">tune</span>
+                      <span data-design-text-token="label-sm">إدارة</span>
+                    </button>
+                    <button type="button" data-school="مدارس الأفق العالمية" class="toggle-status-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm hover:opacity-90 transition-opacity duration-state-change">
+                      <span data-design-text-token="label-sm">تفعيل</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+
+              <!-- School 5 -->
+              <tr class="hover:bg-light-surface-container-low transition-colors duration-state-change">
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-sm">
+                    <div class="w-10 h-10 rounded-md bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0" aria-hidden="true">
+                      <span class="material-symbols-outlined text-title-lg">workspace_premium</span>
+                    </div>
+                    <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">أكاديمية البيان للبنات</span>
+                  </div>
+                </td>
+                <td class="px-gutter-md py-4 font-body text-body-md text-light-on-surface-variant" dir="ltr">
+                  <span data-design-text-token="body-md">albayan.najah-edu.sa</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-md text-light-secondary">
+                  <span data-design-text-token="label-md">المتقدمة</span>
+                </td>
+                <td class="px-gutter-md py-4 font-label text-label-lg text-light-on-surface tabular-nums">
+                  <span data-design-text-token="label-lg">960</span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="status-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                    <span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="label-sm">نشط</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-4">
+                  <div class="flex items-center gap-gutter-xs">
+                    <button type="button" data-school="أكاديمية البيان للبنات" class="manage-school-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-sm hover:bg-light-primary hover:text-light-on-primary transition-colors duration-state-change">
+                      <span class="material-symbols-outlined text-label-md" aria-hidden="true">tune</span>
+                      <span data-design-text-token="label-sm">إدارة</span>
+                    </button>
+                    <button type="button" data-school="أكاديمية البيان للبنات" class="toggle-status-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+                      <span data-design-text-token="label-sm">تعليق</span>
+                    </button>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const mobileToggle = document.getElementById('saas-mobile-toggle');
+      const sidebar = document.getElementById('saas-sidebar');
+      if (mobileToggle && sidebar) {
+        mobileToggle.addEventListener('click', function () {
+          sidebar.classList.toggle('hidden');
+          sidebar.classList.toggle('flex');
+          sidebar.classList.toggle('flex-col');
+        });
+      }
+
+      const noticeEl = document.getElementById('saas-notice');
+      const noticeTextEl = document.getElementById('saas-notice-text');
+      const closeNoticeBtn = document.getElementById('close-saas-notice');
+
+      function showNotice(msg) {
+        if (!noticeEl || !noticeTextEl) return;
+        noticeTextEl.textContent = msg;
+        noticeEl.classList.remove('hidden');
+        noticeEl.classList.add('flex');
+      }
+
+      if (closeNoticeBtn && noticeEl) {
+        closeNoticeBtn.addEventListener('click', function () {
+          noticeEl.classList.add('hidden');
+          noticeEl.classList.remove('flex');
+        });
+      }
+
+      const addSchoolBtn = document.getElementById('add-school-btn');
+      if (addSchoolBtn) {
+        addSchoolBtn.addEventListener('click', function () {
+          showNotice('تم فتح معالج تسجيل مدرسة جديدة وتجهيز النطاق الفرعي السحابي.');
+        });
+      }
+
+      document.querySelectorAll('.manage-school-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const school = btn.getAttribute('data-school');
+          showNotice('تم فتح لوحة إعدادات واشتراك: ' + school);
+        });
+      });
+
+      document.querySelectorAll('.toggle-status-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const school = btn.getAttribute('data-school');
+          const row = btn.closest('tr');
+          const badge = row ? row.querySelector('.status-badge') : null;
+          const isCurrentlyActive = badge && badge.textContent.trim().indexOf('نشط') !== -1;
+
+          if (badge) {
+            if (isCurrentlyActive) {
+              badge.className = 'status-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-error-container text-on-error-container font-label text-label-sm';
+              badge.innerHTML = '<span class="material-symbols-outlined text-label-md" aria-hidden="true">pause_circle</span><span data-design-text-token="label-sm">معلق</span>';
+              btn.className = 'toggle-status-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm hover:opacity-90 transition-opacity duration-state-change';
+              btn.innerHTML = '<span data-design-text-token="label-sm">تفعيل</span>';
+              showNotice('تم تعليق اشتراك ' + school + ' مؤقتاً.');
+            } else {
+              badge.className = 'status-badge inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm';
+              badge.innerHTML = '<span class="material-symbols-outlined text-label-md" aria-hidden="true">check_circle</span><span data-design-text-token="label-sm">نشط</span>';
+              btn.className = 'toggle-status-btn inline-flex items-center gap-1 px-3 py-1.5 rounded bg-light-surface-container-low text-light-on-surface-variant font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change';
+              btn.innerHTML = '<span data-design-text-token="label-sm">تعليق</span>';
+              showNotice('تم تفعيل اشتراك ' + school + ' بنجاح.');
+            }
+          }
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

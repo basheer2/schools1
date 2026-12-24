@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ar</string>
+	<key>CFBundleDisplayName</key>
+	<string>منصة نجاح التعليمية</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>armv7</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<true/>
+
+	<!-- أذونات الكاميرا: لمسح QR/Barcode الذكي وتسجيل الحضور بالصور -->
+	<key>NSCameraUsageDescription</key>
+	<string>تحتاج منصة نجاح التعليمية إلى استخدام الكاميرا لمسح رموز QR والباركود الذكي وتسجيل الحضور بالصور للطلاب الذكور.</string>
+
+	<!-- أذونات الميكروفون: للفصول الافتراضية الصوتية والمرئية LiveKit -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>تحتاج منصة نجاح التعليمية إلى إذن الميكروفون للتفاعل الصوتي والمشاركة داخل الفصول الافتراضية المباشرة (LiveKit).</string>
+
+	<!-- أذونات الصور والتخزين: لحفظ ومشاركة شهادات A4 PDF والكتيب الإلكتروني (25 صفحة) والسندات المالية عبر واتساب -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>تحتاج منصة نجاح التعليمية إلى الوصول للصور والملفات لاختيار المرفقات ومشاركة الشهادات والكتيب الإلكتروني والسندات المالية عبر واتساب.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>تحتاج منصة نجاح التعليمية إلى إذن حفظ الصور والمستندات لحفظ شهادات A4 PDF والكتيب الإلكتروني (25 صفحة) والسندات المالية على جهازك.</string>
+
+	<!-- تمكين حفظ ومشاركة ملفات PDF والمستندات داخل تطبيق الملفات وواتساب -->
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>LSApplicationQueriesSchemes</key>
+	<array>
+		<string>whatsapp</string>
+	</array>
+</dict>
+</plist>
